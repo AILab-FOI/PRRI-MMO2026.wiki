@@ -1,0 +1,178 @@
+# Varaždin Edukativni MMO - GDD
+
+## 1. Naslovna stranica
+
+**Naslov igre:** Varaždin Edukativni MMO  
+**Datum: 28.3**  
+**Inačica: 0.1**  
+**Članovi tima:**  
+- David Čuturić
+- Luka Šuto
+- Mario Tomljanović
+- Jan Buruš
+- Hrvoje Mišanec
+- Filip Knapić
+- Martin Trtanj
+
+## 2. Sadržaj
+
+- [1. Naslovna stranica](#1-naslovna-stranica)
+- [2. Sadržaj](#2-sadržaj)
+- [3. Sažetak](#3-sažetak)
+- [4. Igranje](#4-igranje)
+- [5. Priča i okružje](#5-priča-i-okružje)
+- [6. Vizuali](#6-vizuali)
+- [7. Zvuk i glazba](#7-zvuk-i-glazba)
+- [8. Tehnički opis](#8-tehnički-opis)
+- [9. Plan razvoja](#9-plan-razvoja)
+- [10. Marketing i monetizacija](#10-marketing-i-monetizacija)
+- [11. Dodaci](#11-dodaci)
+
+## 3. Sažetak
+
+### Koncept igre
+
+Varaždin Edukativni MMO je edukativna Roblox MMO igra na temu povijesti grada Varaždina. Igra kombinira istraživanje, multiplayer interakciju i učenje kroz zadatke.
+
+### Jedinstvenost
+
+Igra se ističe povezivanjem edukativnog sadržaja o povijesti Varaždina s otvorenim MMO prostorom, AI 3D prikazima stvarnih lokacija, interaktivnim POI točkama, NPC vodičima i sustavom napretka.
+
+### Ciljna publika
+
+Igra je namijenjena učenicima osnovne škole.
+
+## 4. Igranje
+
+### Osnovne mehanike igre
+
+- otvoreni MMO prostor s više igrača
+- interaktivne točke interesa (POI)
+- edukativne misije ili kvizovi
+- sustav napretka s tipičnim Roblox mehanikama
+- implementacija NPC likova koji vode igrače kroz igru
+- interakcija igrača primjerena za osnovnu školu
+
+### Progresija igre
+
+Napredovanje se temelji na istraživanju lokacija, izvršavanju edukativnih zadataka i kvizova te sustavu napretka kroz bedževe, razine, kolekcije i slične Roblox mehanike.
+
+### Izazovi i nagrade
+
+**Izazovi**
+- istraživanje stvarnih lokacija Varaždina
+- interakcija s NPC likovima i POI točkama
+- rješavanje edukativnih zadataka i kvizova
+
+**Nagrade**
+- bedževi
+- razine
+- kolekcije
+- ostali elementi sustava napretka
+
+### Sučelje i korisničko iskustvo (UI/UX)
+
+Sučelje i interakcije trebaju biti prilagođeni učenicima osnovne škole. Predviđena je dorada korisničkog sučelja tijekom razvoja i internog testiranja.
+
+## 5. Priča i okružje
+
+### Narativ
+
+Igrač kroz interaktivno istraživanje upoznaje povijest grada Varaždina.
+
+### Postavke svijeta
+
+Svijet igre temelji se na povijesti grada Varaždina kroz otvoreni Roblox MMO prostor. Projekt uključuje najmanje 8 stvarnih lokacija, 3D prikaz spomenika, kipova i drugih objekata te interaktivne točke interesa.
+
+### Likovi
+
+NPC likovi vode igrače kroz igru i edukativni sadržaj.
+
+## 6. Vizuali
+
+### Vizualni stil
+
+Vizualni stil igre je AI 3D.
+
+### Dizajn likova
+
+### Dizajni okružja
+
+Okružja igre temelje se na stvarnim lokacijama grada Varaždina i uključuju AI 3D prikaze spomenika, kipova i drugih objekata.
+
+## 7. Zvuk i glazba
+
+### Zvučni efekti
+
+Predviđena je implementacija zvučnih efekata kao dio razvoja i dorade atmosfere igre.
+
+### Glazba
+
+Predviđena je implementacija glazbe kao dio završne dorade projekta.
+
+## 8. Tehnički opis
+
+### Stroj igre
+
+Roblox Studio
+
+### Platforme
+
+Roblox Studio / Roblox
+
+### Sustavski zahtjevi (ako je primjenjivo)
+
+## 9. Plan razvoja
+
+### Ključne točke
+
+| Tjedan (od početka nastave) | Aktivnost | Opis |
+|---|---|---|
+| 2 (09.03.-15.03.) | Planiranje i istraživanje | Definiranje koncepta igre, raspodjela uloga, analiza zahtjeva i odabir alata. |
+| 3 (16.03.-24.05.) | GDD i projektni plan | Izrada GDD-a, definiranje edukativnih ciljeva, funkcionalnosti i prezentacija projektnog plana. |
+| 4 (23.03.-04.05.) | Lokacije i izvori | Odabir najmanje 8 stvarnih lokacija Varaždina, prikupljanje izvora i referenci. |
+| 5 (23.03.-06.05.) | AI 3D modeli i asseti | Izrada, čišćenje i optimizacija AI 3D modela spomenika, kipova i ostalih objekata. |
+| 6 (30.03.-08.05.) | Mapa i POI sustav | Postavljanje svijeta igre, navigacije i interaktivnih točaka interesa. |
+| 7 (06.04.-10.05.) | Multiplayer i NPC-evi | Implementacija više igrača, osnovnih interakcija i NPC vodiča kroz sadržaj. |
+| 8 (13.04.-13.05.) | Misije, kvizovi i napredak | Edukativni zadaci, kvizovi, bedževi, kolekcije i praćenje napretka. |
+| 9 (20.04.-18.05.) | Zvuk, UI i interno testiranje | Dorada korisničkog sučelja, zvuka i prvo sustavno testiranje igre. |
+| 10 (27.04.-20.05.) | Ispravci i optimizacija | Uklanjanje bugova, optimizacija performansi i prilagodba sadržaja ciljnoj skupini. |
+| 11 (04.04.-21.05.) | Dokumentacija i završna priprema | README, GitHub repozitorij, stranica projekta i priprema završne prezentacije. |
+| 12 (11.04.-24.05.) | Završno testiranje i prezentacija | Finalna provjera funkcionalnosti, demonstracija i predstavljanje konačnog rješenja. |
+
+### Pregled proračuna
+
+### Analiza rizika
+
+| Rizik | Vjerojatnost | Utjecaj | Mjere ublažavanja |
+|---|---|---|---|
+| Kašnjenje u razvoju | Srednja | Visok | Redoviti sastanci, praćenje gantograma i jasno postavljeni prioriteti po tjednima. |
+| Tehnički problemi u Robloxu | Visoka | Visok | Rani prototip ključnih mehanika, testiranje po modulima i priprema alternativnih rješenja. |
+| Problemi s AI 3D modelima | Srednja | Visok | Čišćenje i optimizacija modela, ograničenje kompleksnosti i zamjenski asseti ako je potrebno. |
+| Nedostatak kvalitetnih izvora | Srednja | Srednji | Rano prikupljanje izvora, provjera vjerodostojnosti i priprema zamjenskih lokacija. |
+| Neprimjeren sadržaj za ciljnu skupinu | Niska | Visok | Jednostavne i sigurne interakcije, prilagodba jezika i provjera težine zadataka. |
+| Kašnjenje dokumentacije | Srednja | Srednji | Dokumentaciju voditi kontinuirano tijekom razvoja i unaprijed raspodijeliti odgovornosti za README, GDD i repo. |
+
+## 10. Marketing i monetizacija
+
+### Marketinška strategija
+
+### Strategija monetizacije
+
+## 11. Dodaci
+
+### Reference
+
+### Izvori i licence
+
+### Rječnik
+
+- GDD - Game Design Document
+- MMO - Massively Multiplayer Online
+- POI - Point of Interest
+- NPC - Non-Player Character
+- AI 3D - korištenje umjetne inteligencije za izradu ili obradu 3D prikaza i modela
+
+### Dnevnik promjena
+
+- 0.1 - inicijalno popunjena verzija GDD-a na temelju projektnog plana
