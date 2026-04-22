@@ -98,6 +98,11 @@ Vizualni stil igre je AI 3D.
 
 ### Dizajni okružja
 
+### Dizajn UI-a
+
+UI za razgovor sa NPC-evima
+<img width="704" height="137" alt="image" src="https://github.com/user-attachments/assets/8d9cc313-720c-4807-a0bd-8418931ed6c3" />
+
 Okružja igre temelje se na stvarnim lokacijama grada Varaždina i uključuju AI 3D prikaze spomenika, kipova i drugih objekata.
 
 ## 7. Zvuk i glazba
