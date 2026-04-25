@@ -97,10 +97,12 @@ Vizualni stil igre je AI 3D.
 ### Dizajn likova
 
 ### Dizajni okružja
+ Statue Grgura Ninskog u 3D-u.
+<img width="348" height="625" alt="image" src="https://github.com/user-attachments/assets/aef777b5-7481-403d-92ae-4d782a51b373" />
 
 ### Dizajn UI-a
 
-UI za razgovor sa NPC-evima
+UI za razgovor sa NPC-evima.
 <img width="704" height="137" alt="image" src="https://github.com/user-attachments/assets/8d9cc313-720c-4807-a0bd-8418931ed6c3" />
 
 Okružja igre temelje se na stvarnim lokacijama grada Varaždina i uključuju AI 3D prikaze spomenika, kipova i drugih objekata.
