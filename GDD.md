@@ -99,10 +99,10 @@ Vizualni stil igre je AI 3D.
 ### Dizajni okružja
 
 Statue Grgura Ninskog u 3D-u.
-<img width="348" height="625" alt="image" src="https://github.com/user-attachments/assets/aef777b5-7481-403d-92ae-4d782a51b373" />
+![Statua]<img width="348" height="625" alt="image" src="https://github.com/user-attachments/assets/aef777b5-7481-403d-92ae-4d782a51b373" />
 
 Crkva sv. Nikole.
-<img width="372" height="562" alt="image" src="https://github.com/user-attachments/assets/900ebd0e-c180-465d-9c97-2685dfeea4a4" />
+![Crkva]<img width="372" height="562" alt="image" src="https://github.com/user-attachments/assets/900ebd0e-c180-465d-9c97-2685dfeea4a4" />
 
 
 ### Dizajn UI-a
