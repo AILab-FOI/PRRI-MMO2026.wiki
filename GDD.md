@@ -82,7 +82,7 @@ Igrač kroz interaktivno istraživanje upoznaje povijest grada Varaždina.
 
 ### Postavke svijeta
 
-Svijet igre temelji se na povijesti grada Varaždina kroz otvoreni Roblox MMO prostor. Projekt uključuje najmanje 8 stvarnih lokacija, 3D prikaz spomenika, kipova i drugih objekata te interaktivne točke interesa.
+Svijet igre temelji se na povijesti grada Varaždina kroz otvoreni Roblox MMO prostor. Okruženje igre predstavlja prostorni prikaz jednog dijela grada Varaždina u kojem igrači istražuju lokacije i prikupljaju edukativne artefakte. Projekt uključuje najmanje 8 stvarnih lokacija, 3D prikaz spomenika, kipova i drugih objekata te interaktivne točke interesa.
 
 ### Likovi
 
@@ -105,6 +105,8 @@ Statue Grgura Ninskog u 3D-u.
 Crkva sv. Nikole.
 
 <img width="372" height="562" alt="image" src="https://github.com/user-attachments/assets/900ebd0e-c180-465d-9c97-2685dfeea4a4" />
+
+
 
 
 ### Dizajn UI-a
