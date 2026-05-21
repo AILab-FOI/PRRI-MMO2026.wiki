@@ -107,7 +107,7 @@ Crkva sv. Nikole.
 <img width="372" height="562" alt="image" src="https://github.com/user-attachments/assets/900ebd0e-c180-465d-9c97-2685dfeea4a4" />
 
 
-
+Kao dio sustava kolekcija, izrađeno je 9 jedinstvenih collectible objekata. Svaki od njih predstavlja zaseban povijesni artefakt ili simbol karakterističan za grad Varaždin, a zajedno čine cjelovitu kolekciju koju igrači postupno otkrivaju istraživanjem svijeta igre. Svi modeli izrađeni su u AI 3D stilu te optimizirani za Roblox Studio.
 
 ### Dizajn UI-a
 
