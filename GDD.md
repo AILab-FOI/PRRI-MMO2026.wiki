@@ -74,6 +74,24 @@ Napredovanje se temelji na istraživanju lokacija, izvršavanju edukativnih zada
 
 Sučelje i interakcije trebaju biti prilagođeni učenicima osnovne škole. Predviđena je dorada korisničkog sučelja tijekom razvoja i internog testiranja.
 
+###Mini igre i collectiblesi
+
+Kako bi prikupljanje collectibla bilo zanimljivije i edukativno poticajno, određeni collectiblesi nisu slobodno dostupni na mapi, već se otključavaju završetkom mini igara. Svaka mini igra smještena je u blizini stvarne varaždinske lokacije i tematski je vezana uz njezinu povijest.
+Parkur — Stari grad
+Igrač mora završiti parkur (platformer prepreke) postavljen oko Staroga grada kako bi zaslužio collectible vezan uz tu lokaciju. Staze su postavljene po jarku i zidinama tvrđave, što igraču pruža vizualni uvid u fortifikacijsku arhitekturu.
+
+<img width="1062" height="577" alt="parkur_stari_grad" src="https://github.com/user-attachments/assets/035593d3-d829-434f-ace7-7605eaa3783b" />
+
+(Slika 1: Parkur oko Staroga grada u Roblox Studiju)
+
+Labirint — Crkva sv. Nikole
+U blizini Crkve sv. Nikole smješten je labirint koji igrač mora proći kako bi prikupio collectible vezan uz crkvu. Labirint simbolizira složenost gradske jezgre i njezine urbanističke naslage kroz povijest. Na ulazu i izlazu labirinta nalaze se 3D modeli crkve kao orijentacijske točke.
+
+<img width="942" height="622" alt="labirint_crkva" src="https://github.com/user-attachments/assets/1871624e-c518-449a-98d2-58528d6c6e2d" />
+
+(Slika 2: Labirint s modelom Crkve sv. Nikole u Roblox Studiju)
+
+
 ## 5. Priča i okružje
 
 ### Narativ
